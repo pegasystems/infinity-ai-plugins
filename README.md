@@ -4,7 +4,7 @@
 
 Infinity Authoring plugins connect development environments to Pega MCP, enabling you to build Pega applications from a development environment of your choice. By making internal assets available to external tools and agents, Pega is evolving its low-code approach to make application development more automated and accessible to users with different tool preferences.
 
-The repository contains client-specific plugin payloads, marketplace layouts, and checked-in run-time artifacts and skills for producing installable packages.
+The repository contains client-specific plugin payloads and marketplace layouts. The MCP server JAR and skills are published as assets of the GitHub releases, not stored in this repository.
 
 > **Renamed:** the plugin is renamed to `infinity-authoring` from `pega-infinity-authoring`. If you installed it under the old name, please uninstall and reinstall the plugin. 
 
@@ -32,7 +32,7 @@ Access to npm and GitHub is needed on first use only.
 
 If your client times out on the first start, download ahead of time:
 
-    npx -y --package=@pega/infinity-authoring-plugin@0.2.1 infinity-authoring-plugin prefetch
+    npx -y --package=@pega/infinity-authoring-plugin@0.2.4 infinity-authoring-plugin prefetch
 
 ### Without Node.js
 

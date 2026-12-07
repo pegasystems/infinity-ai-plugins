@@ -90,16 +90,16 @@ Copy the shared Pega setup and assistant skills into a Devin skill discovery pat
 From the repository root, copy the following directories:
 
 ```text
-plugins/pega/infinity-ai-plugins/claude/claude-skills/pega-setup
-plugins/pega/infinity-ai-plugins/claude/claude-skills/pega-assistant
+plugins/pega/infinity-ai-plugins/devin/skills/pega-setup
+plugins/pega/infinity-ai-plugins/devin/skills/pega-assistant
 ```
 
 For example, for project-level skills on macOS or Linux:
 
 ```bash
 mkdir -p .devin/skills
-cp -r plugins/pega/infinity-ai-plugins/claude/claude-skills/pega-setup .devin/skills/
-cp -r plugins/pega/infinity-ai-plugins/claude/claude-skills/pega-assistant .devin/skills/
+cp -r plugins/pega/infinity-ai-plugins/devin/skills/pega-setup .devin/skills/
+cp -r plugins/pega/infinity-ai-plugins/devin/skills/pega-assistant .devin/skills/
 ```
 
 The MCP server exposes version-specific Pega authoring skills through its `list-skills` and `get-skill` tools. The copied Devin skills guide initial configuration and general Pega assistance.
