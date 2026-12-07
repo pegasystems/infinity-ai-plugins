@@ -81,8 +81,6 @@ Clone the repository, and then configure the MCP server and skills manually. The
 Claude Code, GitHub Copilot CLI, and Codex plugins include a built-in
 `pega-setup` skill for first-time configuration and troubleshooting.
 
-Devin and opencode users can install the same shared skills by following the [Devin setup instructions](plugins/pega/infinity-ai-plugins/devin/README.md) and [opencode setup instructions](plugins/pega/infinity-ai-plugins/opencode/README.md).
-
 After installing a marketplace plugin or completing manual setup, start a new session and ask the assistant to run
 `pega-setup`.
 
