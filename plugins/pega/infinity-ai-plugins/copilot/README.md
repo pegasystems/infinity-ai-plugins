@@ -13,3 +13,5 @@ Java 17 or later, and access to npm and GitHub on the first run.
 
 Set `pega_infinity_version` to `26-1` in `~/.infinity-rules-mcp/config.json` for a Pega Infinity 26.1
 environment. It selects the matching skills version.
+
+For installation, update and setup steps, see the [repository README](../../../../README.md).
