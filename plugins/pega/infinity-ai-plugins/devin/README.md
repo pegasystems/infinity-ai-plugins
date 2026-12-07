@@ -18,11 +18,11 @@ devin plugins install pegasystems/infinity-ai-plugins#plugins/pega/infinity-ai-p
 
 Devin shows the skills and MCP server the plugin adds before installing; pass `-y` to skip the prompt. Use `--local` to install on this machine only.
 
-Confirm the install with `devin plugins list` and `devin plugins info pega-infinity-authoring`.
+Confirm the install with `devin plugins list` and `devin plugins info infinity-authoring`.
 
 ## 2. Configure the Pega connection
 
-Create or update the MCP run-time configuration file:
+Ask Devin to run the `pega-setup` skill, or create or update the MCP run-time configuration file yourself:
 
 - macOS and Linux: `~/.infinity-rules-mcp/config.json`
 - Windows: `%USERPROFILE%\.infinity-rules-mcp\config.json`
@@ -54,7 +54,7 @@ If the server does not start, run `node -v` to confirm Node.js 22.14 or later, `
 
 ## Updating
 
-Run `devin plugins update pega-infinity-authoring` to refresh the plugin's skills and MCP launcher pin, then restart the Devin session. The MCP server release is chosen by the launcher version pinned in the plugin, so a new server release arrives with a new plugin version.
+Run `devin plugins update infinity-authoring` to refresh the plugin's skills and MCP launcher pin, then restart the Devin session. The MCP server release is chosen by the launcher version pinned in the plugin, so a new server release arrives with a new plugin version.
 
 ## Notes
 
