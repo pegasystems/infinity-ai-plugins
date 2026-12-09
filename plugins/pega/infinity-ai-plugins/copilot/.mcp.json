@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "--package=@pega/infinity-authoring-plugin@0.2.2",
+        "--package=@pega/infinity-authoring-plugin@0.2.4",
         "infinity-authoring-plugin",
         "run-server"
       ]

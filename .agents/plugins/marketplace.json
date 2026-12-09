@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "infinity-authoring",
-      "version": "0.2.2",
+      "version": "0.2.4",
       "displayName": "Infinity Authoring",
       "source": {
         "source": "local",

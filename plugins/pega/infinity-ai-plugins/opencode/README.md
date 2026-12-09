@@ -1,12 +1,14 @@
 # Infinity Authoring OpenCode Plugin
 
-This directory contains the source template for the Infinity Authoring plugin for OpenCode.
+This directory contains the setup files for the Infinity Authoring plugin for OpenCode.
 
 The OpenCode plugin uses the MCP server JAR and the run-time skills downloaded from the
 [GitHub releases](https://github.com/pegasystems/infinity-ai-plugins/releases) of this repository. This directory
 contains only OpenCode-specific skills and MCP wiring.
 
-This source tree is not the final packaged artifact.
+## Prerequisites
+
+- Install Java 17 or later and add `java` to the PATH.
 
 ## Setup
 
@@ -24,7 +26,7 @@ has a `.sha256` file next to it.
 For example, on macOS or Linux (replace the tag and versions with the release you chose):
 
 ```bash
-TAG=release-0.2.1; MCP=0.7.11; SKILLS=0.1.14
+TAG=release-0.2.4; MCP=0.7.23; SKILLS=0.1.19
 BASE=https://github.com/pegasystems/infinity-ai-plugins/releases/download/$TAG
 mkdir -p ~/.infinity-rules-mcp/manual/skills && cd ~/.infinity-rules-mcp/manual
 for f in infinity-rules-mcp-$MCP.jar infinity-skills-$SKILLS.zip; do
@@ -90,7 +92,3 @@ Restart OpenCode to load the MCP server and skills.
 
 Start a new session and ask the assistant to run `pega-setup`. The skill guides you through
 verifying the connection and completing configuration.
-
-## Prerequisites
-
-- Install Java 17 or later and add `java` to the PATH.
