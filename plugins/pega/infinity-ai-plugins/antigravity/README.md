@@ -43,7 +43,7 @@ The skills are then available as `/pega-setup` and `/pega-assistant`.
 If the client times out on the first start, download the runtime ahead of time:
 
 ```bash
-npx -y --package=@pega/infinity-authoring-plugin@0.2.2 infinity-authoring-plugin prefetch
+npx -y --package=@pega/infinity-authoring-plugin@0.2.4 infinity-authoring-plugin prefetch
 ```
 
 ### Updating the plugin
@@ -69,7 +69,7 @@ Check the release page for the latest release tag and asset versions.
 On macOS or Linux:
 
 ```bash
-MCP_TAG=release-0.2.2; MCP=0.7.17; SKILLS_TAG=release-0.2.1; SKILLS=0.1.14
+MCP_TAG=release-0.2.4; MCP=0.7.23; SKILLS_TAG=release-0.2.4; SKILLS=0.1.19
 BASE=https://github.com/pegasystems/infinity-ai-plugins/releases/download
 mkdir -p ~/.infinity-rules-mcp/manual/skills && cd ~/.infinity-rules-mcp/manual
 curl -fLO "$BASE/$MCP_TAG/infinity-rules-mcp-$MCP.jar" && curl -fLO "$BASE/$MCP_TAG/infinity-rules-mcp-$MCP.jar.sha256" && shasum -a 256 -c "infinity-rules-mcp-$MCP.jar.sha256"
@@ -80,7 +80,7 @@ unzip -oq "infinity-skills-$SKILLS.zip" -d skills
 On Windows (PowerShell):
 
 ```powershell
-$MCP_TAG = "release-0.2.2"; $MCP = "0.7.17"; $SKILLS_TAG = "release-0.2.1"; $SKILLS = "0.1.14"
+$MCP_TAG = "release-0.2.4"; $MCP = "0.7.23"; $SKILLS_TAG = "release-0.2.4"; $SKILLS = "0.1.19"
 $BASE = "https://github.com/pegasystems/infinity-ai-plugins/releases/download"
 $ROOT = Join-Path $HOME ".infinity-rules-mcp\manual"
 $SKILLS_DIR = Join-Path $ROOT "skills"
