@@ -20,7 +20,7 @@ The repository contains client-specific plugin payloads and marketplace layouts.
 
 ## Prerequisites
 
-- **Node.js 22.14 or newer** (Claude Code, Copilot CLI, Codex and Devin plugins). Check with `node --version`.
+- **Node.js 22.14 or newer** (Claude Code, Copilot CLI, Codex, Devin and Google Antigravity plugins). Check with `node --version`.
 - **Java 17 or newer** (all clients). Check with `java -version`.
 
 Since plugin version 0.2.1, the plugins start the MCP server with `npx`. On first use the plugin downloads the
@@ -60,7 +60,7 @@ to the Node.js-based launcher. To keep running with Java only:
 
 ## Installing the plugin
 
-Claude Code, GitHub Copilot CLI, and Codex install the plugin from a marketplace hosted in this repository. Devin installs the plugin directly from this repository. Run the commands for your agent:
+Claude Code, GitHub Copilot CLI, and Codex install the plugin from a marketplace hosted in this repository. Devin and Google Antigravity install the plugin directly from this repository. Run the commands for your agent:
 
 | Agent | CLI command |
 | --- | --- |
@@ -68,6 +68,7 @@ Claude Code, GitHub Copilot CLI, and Codex install the plugin from a marketplace
 | GitHub Copilot CLI | `copilot plugin marketplace add https://github.com/pegasystems/infinity-ai-plugins.git`<br> `copilot plugin install infinity-authoring@Pega`  <br> * Restart Copilot CLI for the plugin changes to take effect |
 | Codex | `codex plugin marketplace add https://github.com/pegasystems/infinity-ai-plugins.git`<br> `codex plugin add infinity-authoring@Pega`<br> Alternatively, launch `codex`, type `/plugins`, navigate to `Pega`, and install `Infinity Authoring` |
 | Devin | `devin auth login`<br> `devin plugins install pegasystems/infinity-ai-plugins#plugins/pega/infinity-ai-plugins/devin` |
+| Google Antigravity | `git clone https://github.com/pegasystems/infinity-ai-plugins.git`<br> `agy plugin install ./infinity-ai-plugins/plugins/pega/infinity-ai-plugins/antigravity`<br> See [Google Antigravity setup instructions](plugins/pega/infinity-ai-plugins/antigravity/README.md). |
 
 You can also use SSH Git URLs such as `git@github.com:pegasystems/infinity-ai-plugins.git` in the marketplace commands.
 
@@ -77,6 +78,7 @@ For clients without a plugin, clone this repository, and then configure the MCP 
 
 | Agent | Setup instructions |
 | --- | --- |
+| Google Antigravity | Prefer the plugin install above. To set up manually instead (without Node.js), download the MCP server and skills from the release page, register the server with `agy mcp add` or in `mcp_config.json`, and copy the shared Pega skills into an Antigravity skill directory. See [Google Antigravity setup instructions](plugins/pega/infinity-ai-plugins/antigravity/README.md). |
 | opencode | Merge the `mcp` block from `plugins/pega/infinity-ai-plugins/opencode/opencode.json` into `opencode.json`. Download the MCP server JAR and skills from the release page and set their absolute paths in the config. Copy `plugins/pega/infinity-ai-plugins/opencode/skills/` into `.opencode/skills/` in your project. See [opencode setup instructions](plugins/pega/infinity-ai-plugins/opencode/README.md). |
 
 ## Setting up the plugin after installation
@@ -104,6 +106,7 @@ When this repository publishes a new plugin version, update the installed plugin
 | GitHub Copilot CLI | Run `copilot plugin marketplace update Pega` to refresh the marketplace catalog.<br>Then run `copilot plugin update infinity-authoring@Pega` to update the installed plugin.<br>Quit and reopen Copilot CLI afterward. |
 | Codex | Run `codex plugin marketplace upgrade Pega` to refresh the marketplace catalog.<br>Then run `codex plugin add infinity-authoring@Pega` to refresh the installed plugin, or use the `/plugins` browser to reinstall it from `Pega`.<br>Start a new Codex session afterward. |
 | Devin | Run `devin plugins update infinity-authoring`, then start a new Devin session. |
+| Google Antigravity | Run `git -C ./infinity-ai-plugins pull` and `agy plugin install ./infinity-ai-plugins/plugins/pega/infinity-ai-plugins/antigravity`, then start a new Antigravity session. |
 
 ## Updating manual installations
 
@@ -111,6 +114,7 @@ To update a manual installation, follow these steps for your agent:
 
 | Agent | Update steps |
 | --- | --- |
+| Google Antigravity | Plugin installs update with `git pull` + `agy plugin install`. For manual setups, download the newer JAR and skills ZIP from the latest release, update the paths in `mcp_config.json` (or re-run `agy mcp add`), and start a new Antigravity session. Recopy the shared Pega skills if they changed. See [Google Antigravity setup instructions](plugins/pega/infinity-ai-plugins/antigravity/README.md). |
 | opencode | Download the newer JAR and skills ZIP from the latest release, update the paths in `opencode.json`, and restart opencode. |
 
 > [!TIP]
