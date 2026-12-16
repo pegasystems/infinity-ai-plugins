@@ -40,10 +40,11 @@ single workspace instead, copy the `antigravity` directory into
 
 The skills are then available as `/pega-setup` and `/pega-assistant`.
 
-If the client times out on the first start, download the runtime ahead of time:
+If the client times out on the first start, download the runtime ahead of time. Replace `<version>` with the
+version pinned in the plugin's `mcp_config.json` file:
 
 ```bash
-npx -y --package=@pega/infinity-authoring-plugin@0.2.4 infinity-authoring-plugin prefetch
+npx -y --package=@pega/infinity-authoring-plugin@<version> infinity-authoring-plugin prefetch
 ```
 
 ### Updating the plugin
@@ -64,12 +65,14 @@ register them in Antigravity.
 
 Download `infinity-rules-mcp-<version>.jar`, `infinity-skills-<version>.zip`, and their `.sha256`
 files from the [releases page](https://github.com/pegasystems/infinity-ai-plugins/releases).
-Check the release page for the latest release tag and asset versions.
+Check the release page for the latest release tag and asset versions, and replace the three placeholders
+(`<release-tag>`, `<mcp-version>`, `<skills-version>`) in the following commands with those values. The MCP
+server JAR and the skills ZIP can be attached to different releases, so set the tag for each one.
 
 On macOS or Linux:
 
 ```bash
-MCP_TAG=release-0.2.4; MCP=0.7.23; SKILLS_TAG=release-0.2.4; SKILLS=0.1.19
+MCP_TAG=<release-tag>; MCP=<mcp-version>; SKILLS_TAG=<release-tag>; SKILLS=<skills-version>
 BASE=https://github.com/pegasystems/infinity-ai-plugins/releases/download
 mkdir -p ~/.infinity-rules-mcp/manual/skills && cd ~/.infinity-rules-mcp/manual
 curl -fLO "$BASE/$MCP_TAG/infinity-rules-mcp-$MCP.jar" && curl -fLO "$BASE/$MCP_TAG/infinity-rules-mcp-$MCP.jar.sha256" && shasum -a 256 -c "infinity-rules-mcp-$MCP.jar.sha256"
@@ -80,7 +83,7 @@ unzip -oq "infinity-skills-$SKILLS.zip" -d skills
 On Windows (PowerShell):
 
 ```powershell
-$MCP_TAG = "release-0.2.4"; $MCP = "0.7.23"; $SKILLS_TAG = "release-0.2.4"; $SKILLS = "0.1.19"
+$MCP_TAG = "<release-tag>"; $MCP = "<mcp-version>"; $SKILLS_TAG = "<release-tag>"; $SKILLS = "<skills-version>"
 $BASE = "https://github.com/pegasystems/infinity-ai-plugins/releases/download"
 $ROOT = Join-Path $HOME ".infinity-rules-mcp\manual"
 $SKILLS_DIR = Join-Path $ROOT "skills"

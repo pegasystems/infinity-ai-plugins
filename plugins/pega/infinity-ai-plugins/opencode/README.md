@@ -23,10 +23,11 @@ The MCP server JAR and the Pega skills are published as assets of the
 newest release that lists `infinity-rules-mcp-<version>.jar` and `infinity-skills-<version>.zip`. Each file
 has a `.sha256` file next to it.
 
-For example, on macOS or Linux (replace the tag and versions with the release you chose):
+On macOS or Linux, replace the three placeholders (`<release-tag>`, `<mcp-version>`, `<skills-version>`) with the
+tag and asset versions of the release you chose:
 
 ```bash
-TAG=release-0.2.4; MCP=0.7.23; SKILLS=0.1.19
+TAG=<release-tag>; MCP=<mcp-version>; SKILLS=<skills-version>
 BASE=https://github.com/pegasystems/infinity-ai-plugins/releases/download/$TAG
 mkdir -p ~/.infinity-rules-mcp/manual/skills && cd ~/.infinity-rules-mcp/manual
 for f in infinity-rules-mcp-$MCP.jar infinity-skills-$SKILLS.zip; do
