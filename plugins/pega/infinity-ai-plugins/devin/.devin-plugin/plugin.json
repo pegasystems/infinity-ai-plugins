@@ -1,6 +1,6 @@
 {
   "name": "infinity-authoring",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "displayName": "Infinity Authoring",
   "description": "Author Pega rules with AI. Run the pega-setup skill to connect to your Pega environment.",
   "shortDescription": "Author Pega rules with AI",
